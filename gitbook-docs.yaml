@@ -1,11 +1,10 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
-version: 1
 site:
-  title: "Garage Door Repair Cost Handbook"
+  title: Garage Door Repair Cost Handbook
   structure:
     - type: space
       key: space-handbook
-      title: "Garage Door Repair"
+      title: Garage Door Repair
       path: handbook
       default: true
       content:
